@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+transformers
+torch
+motor
+pymongo
+python-dotenv
+pandas
+scikit-learn
+joblib
+pydantic
+pydantic-settings
+python-multipart

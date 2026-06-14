@@ -1,0 +1,19 @@
+.venv/ 
+*.log 
+
+# Node dependencies and build files
+node_modules/
+dist/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environment variables
+.env
+.env.local
+
+# ML models and generated outputs
+models/
+*.joblib
